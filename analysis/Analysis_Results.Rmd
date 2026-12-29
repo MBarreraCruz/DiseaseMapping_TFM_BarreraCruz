@@ -99,7 +99,7 @@ load("data/RData/waics_uni.RData")
 # waic_coreg_Original  : WAIC escalar
 # var_theta_coreg    : varianza de theta (orden original)
 load("data/RData/theta_coreg_original.RData")
-load("data/RData/waic_coreg_original.RData")
+load("data/RData/waic_coreg_Original.RData")
 load("data/RData/var_theta_coreg.RData")
 
 
@@ -112,7 +112,7 @@ load("data/RData/waic_coreg_directa_inversa.RData")
 # waic_coreg          : vector de 50 WAICs
 # orden_aleatorio_list: lista de 50 vectores de permutación
 load("data/RData/waic_coreg_vec.RData")
-load("data/RData/orden_aleatorio_list.RData")
+load("data/RData/orden_aleatorio_list.Rdata")
 
 # ── WAIC del M-modelo ─────────────────────────────────────────────────────────
 load("data/RData/waic_mmodel.RData")
