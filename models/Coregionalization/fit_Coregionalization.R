@@ -183,7 +183,8 @@ nombres_ordered <- nombres_enf
 
 constantes <- list(
   N = 542, 
-  E = E_full,
+# E = E_full,
+  E = E_ordered,
   Lambda = valores.propios, 
   from.to = from.to, 
   n_vec = nrow(from.to), 
@@ -191,7 +192,8 @@ constantes <- list(
 )
 
 datos <- list(
-  y = y_full,
+# y = y_full,
+  y = y_ordered,
   zero.beta = rep(0, 78) 
 )
  
