@@ -95,7 +95,7 @@ ModeloCoregionalizacion_Original <- nimbleCode({
   # ESTRUCTURA DE M: Triangular superior
   # =============================================
   
-  # Diagonal: M[j,j] = 1
+  # Diagonal: M[j,j] = sd.theta[j]
   for(j in 1:NDis){
     M[j,j] <- sd.theta[j] # NEW-IN
   }
@@ -156,16 +156,16 @@ y_ordered       <- y_full
 E_ordered       <- E_full
 nombres_ordered <- nombres_enf
 
-## ── Ordenación directa (menor a mayor casos totales) ────────────────────────
+## ── Ordenación directa (mayor a menor casos totales) ────────────────────────
 # total_casos    <- colSums(y_full)
-# orden_directo  <- order(total_casos, decreasing = FALSE)
+# orden_directo  <- order(total_casos, decreasing = TRUE)
 # y_ordered       <- y_full[, orden_directo]
 # E_ordered       <- E_full[, orden_directo]
 # nombres_ordered <- nombres_enf[orden_directo]
 
-## ── Ordenación inversa (mayor a menor casos totales) ────────────────────────
+## ── Ordenación inversa (menor a mayor casos totales) ────────────────────────
 # total_casos    <- colSums(y_full)
-# orden_inverso  <- order(total_casos, decreasing = TRUE)
+# orden_inverso  <- order(total_casos, decreasing = FALSE)
 # y_ordered       <- y_full[, orden_inverso]
 # E_ordered       <- E_full[, orden_inverso]
 # nombres_ordered <- nombres_enf[orden_inverso]
@@ -234,7 +234,7 @@ Coreg.MW.prem.Final_OrdenOriginal <- pNimble(
     summary = TRUE, 
     WAIC = TRUE,  
     monitors = parametros, 
-    ntfyAccount = "mariabarrera_nimble", 
+  # ntfyAccount = "your_ntfyAccount", 
     HMC = TRUE)
 
 
